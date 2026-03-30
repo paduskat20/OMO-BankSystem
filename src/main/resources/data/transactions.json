@@ -1,0 +1,1 @@
+[{"senderAccountNumber":"1234567898","recipientAccountNumber":"1234567875","amount":100,"currencyType":"CZK","description":"Description","status":"SUCCESSFULLY_COMPLETED","transactionType":"TRANSFER","owner":81,"transactionKind":"DEBIT","id":905,"readyToPay":true,"creationDate":[2024,1,14],"effectiveDate":null}]
